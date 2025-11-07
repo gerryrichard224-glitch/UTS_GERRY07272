@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshWater Mart - UTS</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>??</text></svg>">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header { 
+            background: linear-gradient(135deg, #4fc3f7, #0288d1); 
+            color: white; 
+            padding: 30px 20px; 
+            text-align: center; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        nav { 
+            background: #0288d1; 
+            padding: 15px; 
+            text-align: center; 
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin: 0 15px; 
+            padding: 10px 15px; 
+            border-radius: 4px;
+            transition: background 0.3s;
+            font-weight: bold;
+        }
+        
+        nav a:hover { 
+            background: #0277bd; 
+        }
+        
+        main { 
+            padding: 20px; 
+            max-width: 1000px; 
+            margin: 0 auto; 
+            min-height: calc(100vh - 280px);
+        }
+        
+        footer { 
+            background: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+            margin-top: 30px; 
+        }
+        
+        .product { 
+            border: 1px solid #ddd; 
+            padding: 20px; 
+            margin: 15px 0; 
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .product:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .product-info {
+            flex: 1;
+        }
+        
+        .product-price {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #0288d1;
+        }
+        
+        .hero {
+            background: #e3f2fd;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        
+        h2 {
+            color: #0288d1;
+            border-bottom: 2px solid #e3f2fd;
+            padding-bottom: 10px;
+        }
+        
+        .section {
+            margin: 40px 0;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .about-section {
+            background: #f5f5f5;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+            
+            .product {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .product-price {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>?? FreshWater Mart</h1>
+        <p>Air Mineral Segar untuk Hidup Sehat</p>
+    </header>
+    
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="promo.html">Promo</a>
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang Kami</a>
+    </nav>
+    
+    <main>
+        <div class="hero">
+            <h2>Selamat Datang di Toko Kami!</h2>
+            <p>Kami menyediakan berbagai merek air mineral berkualitas dengan harga terjangkau untuk kesehatan Anda.</p>
+        </div>
+        
+        <section class="section" id="produk">
+            <h2>Produk Unggulan</h2>
+            <div class="product">
+                <div class="product-info">
+                    <h3>Aqua 600ml</h3>
+                    <p>Air mineral murni dari sumber terpilih dengan kandungan mineral alami.</p>
+                </div>
+                <div class="product-price">Rp 5.000</div>
+            </div>
+            <div class="product">
+                <div class="product-info">
+                    <h3>Club 600ml</h3>
+                    <p>Air mineral dengan proses penyaringan modern untuk kemurnian optimal.</p>
+                </div>
+                <div class="product-price">Rp 4.500</div>
+            </div>
+            <div class="product">
+                <div class="product-info">
+                    <h3>Vit 600ml</h3>
+                    <p>Air mineral dengan tambahan vitamin untuk kesehatan sehari-hari.</p>
+                </div>
+                <div class="product-price">Rp 4.000</div>
+            </div>
+        </section>
+        
+        <section class="about-section" id="tentang">
+            <h2>Tentang Kami</h2>
+            <p>FreshWater Mart adalah toko air mineral yang berkomitmen untuk menyediakan produk-produk berkualitas tinggi dengan harga terjangkau. Kami percaya bahwa air mineral yang segar dan bersih adalah kunci untuk hidup sehat.</p>
+            <p>Dengan pengalaman lebih dari 5 tahun di industri ini, kami telah melayani ribuan pelanggan dengan produk-produk terbaik dari merek ternama.</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 FreshWater Mart - UTS Praktikum</p>
+        <p><strong>NIM: 123456789 | Nama: Gerry</strong></p>
+    </footer>
+</body>
+</html>
